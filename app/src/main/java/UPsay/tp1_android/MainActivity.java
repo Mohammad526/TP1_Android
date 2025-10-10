@@ -1,6 +1,8 @@
 package UPsay.tp1_android;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +22,12 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+    }
+
+    public void dessin(View view) {
+        TextView editText = (TextView) findViewById(R.id.monText);
+        editText.setText("YES !!!");
+        editText.findViewById(R.id.button2);
+        setContentView(R.layout.gestionaire2);
     }
 }
